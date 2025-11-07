@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IWB PTY LTD - Fighting e-Waste</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">IWB PTY LTD</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="navMenu">
+                  
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="Contacts..html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Homepage -->
+        <section id="homepage" class="page">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="container">
+                    <h1>Fighting e-Waste, Forging a Sustainable Future</h1>
+                    <p>here
+                    Here at IWB PTY LTD we have a mission to collect electronic waste which  helps to keep the environment clean. .</p>
+                    <a href="#about" class="btn">Learn More</a>
+                </div>
+            </section>
+
+            <!-- Content Section -->
+            <section class="content-section" id="about">
+                <div class="container">
+                    <h2 class="section-title">Our Mission</h2>
+                    <div class="columns">
+                        <div class="column">
+                            <h3>The Problem</h3>
+                            <p>Electronic waste is  very harmful to our environment.</p>
+                        </div>
+                        <div class="column">
+                            <h3>Our Solution</h3>
+                            <p>IWB PTY LTD provides comprehensive e-waste recycling solutions that ensure electronic devices are disposed of responsibly. We recover valuable materials, safely handle hazardous components, and help businesses meet their sustainability goals.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container footer-container">
+                <div class="copyright">© 2023 IWB PTY LTD. All rights reserved</div>
+                <div class="footer-link"><a href="contact.html">Contact Us</a></div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navMenu = document.getElementById('navMenu');
+            const menuToggle = document.getElementById('menuToggle');
+            
+            if (!navMenu.contains(event.target) && !menuToggle.contains(event.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
